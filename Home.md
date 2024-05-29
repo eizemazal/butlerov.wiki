@@ -9,10 +9,10 @@ If you're a contributor here you can read about:
   - Menu + MenuButton
   - Action
 
-- Converter:
+- [Converter](https://github.com/eizemazal/butlerov/wiki/Converter):
   - MolConverter
   - SmilesConverter
 
-- Graph:
+- [Graph](https://github.com/eizemazal/butlerov/wiki/Graph):
   - Edge
   - Vertex
